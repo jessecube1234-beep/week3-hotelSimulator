@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Styles-->
+    <link rel="stylesheet" href="styles.css">
+
+
+    <title>Hotel Simulator</title>
+</head>
+<body>
+    <header>
+        <h1>Hotel Check-In System</h1>
+        <p>Welcome to our online check-in system!</p>
+    </header>
+    <main>
+        <!--Check in form-->
+        <section id="check-in">
+            <h2 id="checkInHeading">Check-In Form:</h2>
+            <form id="checkInForm">
+                <!--Guest name-->
+                <label for="guestName">Guest Name:</label>
+                <input type="text" id="guestName" required><br>
+
+                <!--Room number-->
+                <label for="roomNumber">Room Number:</label>
+                <input type="number" id="roomNumber" required min="1"><br>
+
+                <!--Length of stay-->
+                <label for="stayDuration">Stay Duration (Days):</label>
+                <input type="number" id="stayDuration" required min="1"><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <!--Guest list-->
+        <section id="guest-list">
+            <h2 id="guestListHeading">Guest List:</h2>
+            <div id="guestList"></div>
+        </section>
+    </main>
+
+    <!--Script-->
+    <script src="main.js"></script>
+</body>
+</html>
